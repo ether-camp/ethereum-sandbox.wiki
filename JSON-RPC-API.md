@@ -173,7 +173,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":
 
 #### net_peerCount
 
-Returns number of peers currently connected to the client. Always returns "0x0".
+Returns number of peers currently connected to the client. Always returns `0x0`.
 
 ##### Parameters
 none
@@ -191,7 +191,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"net_peerCount","params":[],"id":
 {
   "id":74,
   "jsonrpc": "2.0",
-  "result": "0x2" // 2
+  "result": "0x0"
 }
 ```
 
@@ -252,7 +252,30 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"eth_coinbase","params":[],"id":6
 
 ### eth_mining
 
-Not implemented.
+Returns `true` if client is actively mining new blocks. Always returns `false`;
+
+##### Parameters
+none
+
+##### Returns
+
+`Boolean` - returns `true` of the client is mining, otherwise `false`.
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"eth_mining","params":[],"id":71}'
+
+// Result
+{
+  "id":71,
+  "jsonrpc": "2.0",
+  "result": true
+}
+
+```
+
+***
 
 ### eth_hashrate
 

@@ -60,6 +60,8 @@
 * [shh_getFilterChanges](#shh_getfilterchanges)
 * [shh_getMessages](#shh_getmessages)
 
+[JSON RPC API Reference](https://github.com/ethereum/wiki/wiki/JSON-RPC)
+
 ### web3_clientVersion
 
 Returns the current client version.
@@ -252,7 +254,7 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"eth_coinbase","params":[],"id":6
 
 ### eth_mining
 
-Returns `true` if client is actively mining new blocks. Always returns `false`;
+Returns `true` if client is actively mining new blocks. Always returns `false`.
 
 ##### Parameters
 none

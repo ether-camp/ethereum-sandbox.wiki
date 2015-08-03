@@ -84,6 +84,8 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"web3_clientVersion","params":[],
 }
 ```
 
+***
+
 ### web3_sha3
 
 Returns SHA3 of the given data.
@@ -115,9 +117,33 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"web3_sha3","params":["0x68656c6c
 }
 ```
 
+***
+
 ### net_version
 
-Not implemented.
+Returns `true` if client is actively listening for network connections.
+
+##### Parameters
+none
+
+##### Returns
+
+`Boolean` - `true` when listening, otherwise `false`.
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":67}'
+
+// Result
+{
+  "id":67,
+  "jsonrpc":"2.0",
+  "result":true
+}
+```
+
+***
 
 ### net_peerCount
 

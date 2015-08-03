@@ -121,6 +121,36 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"web3_sha3","params":["0x68656c6c
 
 ### net_version
 
+Returns the current network protocol version.
+
+##### Parameters
+none
+
+##### Returns
+
+`String` - The current network protocol version
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"net_version","params":[],"id":67}'
+
+// Result
+{
+  "id":67,
+  "jsonrpc": "2.0",
+  "result": "59"
+}
+```
+
+***
+
+### net_peerCount
+
+Not implemented.
+
+### net_listening
+
 Returns `true` if client is actively listening for network connections.
 
 ##### Parameters
@@ -144,14 +174,6 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":
 ```
 
 ***
-
-### net_peerCount
-
-Not implemented.
-
-### net_listening
-
-Not implemented.
 
 ### eth_protocolVersion
 

@@ -308,7 +308,29 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"eth_hashrate","params":[],"id":7
 
 ### eth_gasPrice
 
-Not implemented.
+Returns the current price per gas in wei. Always returns `0x0`.
+
+##### Parameters
+none
+
+##### Returns
+
+`QUANTITY` - integer of the current gas price in wei.
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"eth_gasPrice","params":[],"id":73}'
+
+// Result
+{
+  "id":73,
+  "jsonrpc": "2.0",
+  "result": "0x0"
+}
+```
+
+***
 
 ### eth_accounts
 

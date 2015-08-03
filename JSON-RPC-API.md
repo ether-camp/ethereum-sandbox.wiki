@@ -145,10 +145,6 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"net_version","params":[],"id":67
 
 ***
 
-### net_peerCount
-
-Not implemented.
-
 ### net_listening
 
 Returns `true` if client is actively listening for network connections.
@@ -170,6 +166,32 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"net_listening","params":[],"id":
   "id":67,
   "jsonrpc":"2.0",
   "result":true
+}
+```
+
+***
+
+#### net_peerCount
+
+Returns number of peers currently connected to the client. Always returns "0x0".
+
+##### Parameters
+none
+
+##### Returns
+
+`QUANTITY` - integer of the number of connected peers.
+
+##### Example
+```js
+// Request
+curl -X POST --data '{"jsonrpc":"2.0","method":"net_peerCount","params":[],"id":74}'
+
+// Result
+{
+  "id":74,
+  "jsonrpc": "2.0",
+  "result": "0x2" // 2
 }
 ```
 
